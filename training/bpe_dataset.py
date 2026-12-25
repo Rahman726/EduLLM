@@ -2,6 +2,7 @@
 
 from collections.abc import Mapping, Sequence
 import json
+import math
 from pathlib import Path
 import random
 import re
@@ -46,16 +47,16 @@ def validate_bpe_training_config(config: Mapping[str, Any]) -> dict[str, Any]:
             raise ValueError(f"{name} must be a positive integer")
     if "learning_rate" in config:
         value = config["learning_rate"]
-        if isinstance(value, bool) or not isinstance(value, (int, float)) or value <= 0:
-            raise ValueError("learning_rate must be a positive number")
+        if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value) or value <= 0:
+            raise ValueError("learning_rate must be a finite positive number")
     if "weight_decay" in config:
         value = config["weight_decay"]
-        if isinstance(value, bool) or not isinstance(value, (int, float)) or value < 0:
-            raise ValueError("weight_decay must be a non-negative number")
+        if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value) or value < 0:
+            raise ValueError("weight_decay must be a finite non-negative number")
     if "gradient_clipping" in config:
         value = config["gradient_clipping"]
-        if isinstance(value, bool) or not isinstance(value, (int, float)) or value <= 0:
-            raise ValueError("gradient_clipping must be a positive number")
+        if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value) or value <= 0:
+            raise ValueError("gradient_clipping must be a finite positive number")
     if "device" in config and config["device"] != "cpu":
         raise ValueError("BPE training supports CPU device only")
     return dict(config)

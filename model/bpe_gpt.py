@@ -62,7 +62,6 @@ class BpeGPT(nn.Module):
     def __init__(self, tokenizer: BPETokenizer, config: Mapping[str, Any]) -> None:
         super().__init__()
         self.config = validate_bpe_model_config(config, tokenizer)
-        self.tokenizer_fingerprint_source = tokenizer
         self.device = torch.device("cpu")
         self.embeddings = TokenAndPositionEmbedding(
             vocab_size=tokenizer.vocab_size,
