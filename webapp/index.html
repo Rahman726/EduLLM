@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EduLLM local testing</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="panel">
+    <header>
+      <h1>EduLLM testing</h1>
+      <p class="subhead">Local inference interface</p>
+    </header>
+
+    <section class="runtime" aria-label="Model runtime status">
+      <div><span class="label">Checkpoint</span><span id="checkpoint">Loading…</span></div>
+      <div><span class="label">Training step</span><span id="training-step">—</span></div>
+      <div><span class="label">Device</span><span id="device">CPU</span></div>
+    </section>
+
+    <label for="prompt">Prompt</label>
+    <textarea id="prompt" rows="6" spellcheck="false" placeholder="Enter a prompt using characters supported by the loaded tokenizer."></textarea>
+
+    <div class="controls">
+      <label for="strategy">Decoding</label>
+      <select id="strategy">
+        <option value="greedy">Greedy</option>
+        <option value="temperature">Temperature</option>
+        <option value="top_k">Top-k</option>
+      </select>
+      <button id="generate" type="button">Generate</button>
+      <button id="clear-input" class="secondary" type="button">Clear input</button>
+      <button id="clear-output" class="secondary" type="button">Clear output</button>
+    </div>
+
+    <section aria-labelledby="output-label">
+      <h2 id="output-label">Generated continuation</h2>
+      <pre id="output" aria-live="polite"></pre>
+      <p id="error" class="error" role="alert" hidden></p>
+    </section>
+    <p class="note">Generated text is experimental and may be incorrect.</p>
+  </main>
+</body>
+</html>

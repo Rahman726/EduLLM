@@ -1,0 +1,152 @@
+{
+  "runs": [
+    {
+      "started_at_utc": "2026-12-25T07:28:03.746728+00:00",
+      "training_config": {
+        "block_size": 16,
+        "batch_size": 8,
+        "train_split": 0.9,
+        "validation_split": 0.1,
+        "learning_rate": 0.0003,
+        "max_training_steps": 100,
+        "evaluation_interval": 10,
+        "evaluation_batches": 2,
+        "weight_decay": 0.01,
+        "gradient_clipping": 1.0,
+        "random_seed": 42,
+        "checkpoint_interval": 50,
+        "device": "cpu"
+      },
+      "model_config": {
+        "vocab_size": 75,
+        "embedding_dim": 32,
+        "block_size": 16,
+        "hidden_dim": 64,
+        "dropout": 0.1,
+        "model_type": "causal_attention",
+        "device": "cpu",
+        "num_heads": 4,
+        "attention_dropout": 0.1,
+        "use_causal_mask": true,
+        "attention_bias": true,
+        "num_transformer_blocks": 2,
+        "feed_forward_expansion_factor": 2,
+        "max_sequence_length": 16
+      },
+      "result": {
+        "initial_training_loss": 4.6022162437438965,
+        "final_training_loss": 3.0989311933517456,
+        "validation_loss": 3.33635938167572,
+        "last_step_loss": 3.142730951309204,
+        "training_step": 100,
+        "parameters_updated": true,
+        "trainable_parameters": 22539,
+        "elapsed_seconds": 5.314214699999866,
+        "checkpoints": [
+          "checkpoints\\expanded_vocabulary\\edullm_step_000050.pt",
+          "checkpoints\\expanded_vocabulary\\edullm_step_000100.pt"
+        ]
+      },
+      "metrics": [
+        {
+          "step": 0,
+          "training_loss": 4.6022162437438965,
+          "validation_loss": 4.466752767562866,
+          "learning_rate": 0.0003,
+          "elapsed_seconds": 0.0
+        },
+        {
+          "step": 10,
+          "training_loss": 4.0499656200408936,
+          "validation_loss": 4.121447324752808,
+          "step_loss": 4.153931617736816,
+          "gradient_norm": 2.444969654083252,
+          "learning_rate": 0.0003,
+          "elapsed_seconds": 0.5687400999995589
+        },
+        {
+          "step": 20,
+          "training_loss": 3.8168941736221313,
+          "validation_loss": 3.9388420581817627,
+          "step_loss": 3.888658046722412,
+          "gradient_norm": 2.061166524887085,
+          "learning_rate": 0.0003,
+          "elapsed_seconds": 0.9147615000001679
+        },
+        {
+          "step": 30,
+          "training_loss": 3.6637630462646484,
+          "validation_loss": 3.8228542804718018,
+          "step_loss": 3.7040622234344482,
+          "gradient_norm": 1.7103971242904663,
+          "learning_rate": 0.0003,
+          "elapsed_seconds": 1.2415844999995898
+        },
+        {
+          "step": 40,
+          "training_loss": 3.5471346378326416,
+          "validation_loss": 3.716977834701538,
+          "step_loss": 3.6458353996276855,
+          "gradient_norm": 1.3829480409622192,
+          "learning_rate": 0.0003,
+          "elapsed_seconds": 1.5750910000006115
+        },
+        {
+          "step": 50,
+          "training_loss": 3.454870104789734,
+          "validation_loss": 3.6090025901794434,
+          "step_loss": 3.6557729244232178,
+          "gradient_norm": 1.396559476852417,
+          "learning_rate": 0.0003,
+          "elapsed_seconds": 2.2357737999991514
+        },
+        {
+          "step": 60,
+          "training_loss": 3.367874026298523,
+          "validation_loss": 3.5317511558532715,
+          "step_loss": 3.431239604949951,
+          "gradient_norm": 1.3339033126831055,
+          "learning_rate": 0.0003,
+          "elapsed_seconds": 2.7938350999993418
+        },
+        {
+          "step": 70,
+          "training_loss": 3.296958327293396,
+          "validation_loss": 3.4721089601516724,
+          "step_loss": 3.6184937953948975,
+          "gradient_norm": 1.2332311868667603,
+          "learning_rate": 0.0003,
+          "elapsed_seconds": 3.2931931000002805
+        },
+        {
+          "step": 80,
+          "training_loss": 3.2298322916030884,
+          "validation_loss": 3.4201064109802246,
+          "step_loss": 3.587878465652466,
+          "gradient_norm": 1.2869372367858887,
+          "learning_rate": 0.0003,
+          "elapsed_seconds": 4.113217399999485
+        },
+        {
+          "step": 90,
+          "training_loss": 3.1633516550064087,
+          "validation_loss": 3.3724628686904907,
+          "step_loss": 3.342500925064087,
+          "gradient_norm": 1.5145219564437866,
+          "learning_rate": 0.0003,
+          "elapsed_seconds": 4.737939700000425
+        },
+        {
+          "step": 100,
+          "training_loss": 3.0989311933517456,
+          "validation_loss": 3.33635938167572,
+          "step_loss": 3.142730951309204,
+          "gradient_norm": 1.3135790824890137,
+          "learning_rate": 0.0003,
+          "elapsed_seconds": 5.2836554999994405
+        }
+      ],
+      "resumed_from": null
+    }
+  ]
+}

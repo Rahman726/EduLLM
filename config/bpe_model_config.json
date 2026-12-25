@@ -1,0 +1,15 @@
+{
+  "embedding_dim": 32,
+  "block_size": 16,
+  "hidden_dim": 64,
+  "dropout": 0.1,
+  "model_type": "causal_attention",
+  "device": "cpu",
+  "num_heads": 4,
+  "attention_dropout": 0.1,
+  "use_causal_mask": true,
+  "attention_bias": true,
+  "num_transformer_blocks": 2,
+  "feed_forward_expansion_factor": 2,
+  "max_sequence_length": 16
+}

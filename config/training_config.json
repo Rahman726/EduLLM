@@ -1,0 +1,15 @@
+{
+  "block_size": 16,
+  "batch_size": 8,
+  "train_split": 0.9,
+  "validation_split": 0.1,
+  "learning_rate": 0.0003,
+  "max_training_steps": 12,
+  "evaluation_interval": 4,
+  "evaluation_batches": 2,
+  "weight_decay": 0.01,
+  "gradient_clipping": 1.0,
+  "random_seed": 42,
+  "checkpoint_interval": 6,
+  "device": "cpu"
+}

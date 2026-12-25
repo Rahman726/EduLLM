@@ -1,0 +1,12 @@
+{
+  "dataset": "data\\educational_cleaned.txt",
+  "vocab_size_requested": 300,
+  "vocab_size_learned": 300,
+  "min_pair_frequency": 2,
+  "merge_count": 44,
+  "utf8_bytes": 1165,
+  "encoded_token_count": 754,
+  "token_reduction_percent": 35.28,
+  "exact_reconstruction": true,
+  "vocabulary_file": "educational_bpe_vocab.json"
+}

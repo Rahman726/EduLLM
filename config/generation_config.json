@@ -1,0 +1,7 @@
+{
+  "max_new_tokens": 40,
+  "temperature": 0.8,
+  "top_k": 5,
+  "decoding_strategy": "top_k",
+  "random_seed": 42
+}

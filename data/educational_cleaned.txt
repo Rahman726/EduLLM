@@ -1,0 +1,8 @@
+Computer Science
+Computer science studies how computers represent information and follow instructions. An algorithm is a clear sequence of steps for solving a problem. A program expresses those steps in a language a computer can execute. Testing helps us find mistakes and improve a program.
+Mathematics
+Mathematics uses numbers, patterns, and logical reasoning. Fractions describe equal parts of a whole; for example, one half plus one quarter equals three quarters. A triangle has three sides, and the angles inside a triangle add up to 180 degrees.
+General Science
+Science builds explanations by observing the natural world and checking ideas with evidence. Plants use light, water, and carbon dioxide to make sugars through photosynthesis. In a simple electric circuit, a closed path lets electric current flow from a source through components and back to the source.
+English
+English gives us tools to communicate ideas through speaking and writing. A complete sentence usually expresses a complete thought and begins with a capital letter. Careful readers use context to understand unfamiliar words, while writers revise sentences to make their meaning clear.

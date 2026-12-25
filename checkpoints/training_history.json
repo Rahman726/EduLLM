@@ -1,0 +1,89 @@
+{
+  "runs": [
+    {
+      "started_at_utc": "2026-12-24T15:18:49.003352+00:00",
+      "training_config": {
+        "block_size": 16,
+        "batch_size": 8,
+        "train_split": 0.9,
+        "validation_split": 0.1,
+        "learning_rate": 0.0003,
+        "max_training_steps": 12,
+        "evaluation_interval": 4,
+        "evaluation_batches": 2,
+        "weight_decay": 0.01,
+        "gradient_clipping": 1.0,
+        "random_seed": 42,
+        "checkpoint_interval": 6,
+        "device": "cpu"
+      },
+      "model_config": {
+        "vocab_size": 42,
+        "embedding_dim": 32,
+        "block_size": 16,
+        "hidden_dim": 64,
+        "dropout": 0.1,
+        "model_type": "causal_attention",
+        "device": "cpu",
+        "num_heads": 4,
+        "attention_dropout": 0.1,
+        "use_causal_mask": true,
+        "attention_bias": true,
+        "num_transformer_blocks": 2,
+        "feed_forward_expansion_factor": 2,
+        "max_sequence_length": 16
+      },
+      "result": {
+        "initial_training_loss": 3.9729807376861572,
+        "final_training_loss": 3.5138232707977295,
+        "validation_loss": 3.5626165866851807,
+        "last_step_loss": 3.625486135482788,
+        "training_step": 12,
+        "parameters_updated": true,
+        "trainable_parameters": 20394,
+        "elapsed_seconds": 0.21602139999595238,
+        "checkpoints": [
+          "C:\\Users\\Rehman_Awan\\OneDrive\\Desktop\\EduLLM\\checkpoints\\edullm_step_000006.pt",
+          "C:\\Users\\Rehman_Awan\\OneDrive\\Desktop\\EduLLM\\checkpoints\\edullm_step_000012.pt"
+        ]
+      },
+      "metrics": [
+        {
+          "step": 0,
+          "training_loss": 3.9729807376861572,
+          "validation_loss": 3.9831838607788086,
+          "learning_rate": 0.0003,
+          "elapsed_seconds": 0.0
+        },
+        {
+          "step": 4,
+          "training_loss": 3.757118582725525,
+          "validation_loss": 3.789527177810669,
+          "step_loss": 3.886073350906372,
+          "gradient_norm": 3.076864242553711,
+          "learning_rate": 0.0003,
+          "elapsed_seconds": 0.06785200000012992
+        },
+        {
+          "step": 8,
+          "training_loss": 3.6098743677139282,
+          "validation_loss": 3.6535611152648926,
+          "step_loss": 3.671541213989258,
+          "gradient_norm": 2.194495677947998,
+          "learning_rate": 0.0003,
+          "elapsed_seconds": 0.14046209999651182
+        },
+        {
+          "step": 12,
+          "training_loss": 3.5138232707977295,
+          "validation_loss": 3.5626165866851807,
+          "step_loss": 3.625486135482788,
+          "gradient_norm": 2.0308961868286133,
+          "learning_rate": 0.0003,
+          "elapsed_seconds": 0.2031924999973853
+        }
+      ],
+      "resumed_from": null
+    }
+  ]
+}
