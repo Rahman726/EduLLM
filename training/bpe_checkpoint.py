@@ -1,7 +1,5 @@
 """Safe checkpoint persistence for the separate BPE GPT model."""
 
-import hashlib
-import json
 import os
 from pathlib import Path
 import pickle
@@ -12,19 +10,12 @@ import torch
 
 from model.bpe_gpt import BpeGPT, validate_bpe_model_config
 from tokenizer.bpe_tokenizer import BPETokenizer
-from training.bpe_dataset import validate_bpe_training_config
+from training.bpe_dataset import bpe_dataset_tokenizer_fingerprint, validate_bpe_training_config
 
 
 def bpe_tokenizer_fingerprint(tokenizer: BPETokenizer) -> str:
     """Hash token bytes and merge ordering to bind checkpoints to exact BPE IDs."""
-    if not isinstance(tokenizer, BPETokenizer):
-        raise TypeError("tokenizer must be a BPETokenizer")
-    state = {
-        "tokens_hex": [token.hex() for token in tokenizer.tokens],
-        "merge_rules": tokenizer.merge_rules,
-    }
-    encoded = json.dumps(state, separators=(",", ":"), sort_keys=True).encode("ascii")
-    return hashlib.sha256(encoded).hexdigest()
+    return bpe_dataset_tokenizer_fingerprint(tokenizer)
 
 
 def save_bpe_checkpoint(

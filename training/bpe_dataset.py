@@ -1,6 +1,7 @@
 """Separate BPE corpus preparation and next-token datasets for EduLLM."""
 
 from collections.abc import Mapping, Sequence
+import hashlib
 import json
 import math
 from pathlib import Path
@@ -98,6 +99,18 @@ def split_educational_sentences(text: str) -> list[dict[str, str]]:
     return segments
 
 
+def bpe_dataset_tokenizer_fingerprint(tokenizer: BPETokenizer) -> str:
+    """Fingerprint exact token IDs and merge order for dataset provenance."""
+    if not isinstance(tokenizer, BPETokenizer):
+        raise TypeError("tokenizer must be a BPETokenizer")
+    state = {
+        "tokens_hex": [token.hex() for token in tokenizer.tokens],
+        "merge_rules": tokenizer.merge_rules,
+    }
+    encoded = json.dumps(state, separators=(",", ":"), sort_keys=True).encode("ascii")
+    return hashlib.sha256(encoded).hexdigest()
+
+
 def build_bpe_dataset_artifact(
     source_path: str | Path,
     tokenizer_path: str | Path,
@@ -157,6 +170,7 @@ def build_bpe_dataset_artifact(
         "format_version": DATASET_VERSION,
         "source_file": str(source),
         "tokenizer_file": str(tokenizer_path),
+        "tokenizer_fingerprint": bpe_dataset_tokenizer_fingerprint(tokenizer),
         "vocab_size": tokenizer.vocab_size,
         "statistics": {
             "source_characters_including_headings": len(text),
@@ -194,6 +208,15 @@ def load_bpe_dataset(path: str | Path) -> dict[str, Any]:
         raise ValueError("file is not an EduLLM BPE training dataset")
     if payload.get("format_version") != DATASET_VERSION:
         raise ValueError("unsupported BPE dataset format version")
+    fingerprint = payload.get("tokenizer_fingerprint")
+    # Older Phase 12 artifacts lack this optional provenance field. The
+    # training engine validates their IDs by re-encoding every stored sentence.
+    if fingerprint is not None and (
+        not isinstance(fingerprint, str)
+        or len(fingerprint) != 64
+        or any(character not in "0123456789abcdef" for character in fingerprint)
+    ):
+        raise ValueError("BPE dataset tokenizer_fingerprint must be a SHA-256 hex digest")
     vocab_size = payload.get("vocab_size")
     if isinstance(vocab_size, bool) or not isinstance(vocab_size, int) or vocab_size < 256:
         raise ValueError("BPE dataset vocab_size must be an integer of at least 256")

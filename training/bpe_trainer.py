@@ -27,6 +27,7 @@ from training.bpe_checkpoint import (
     save_bpe_checkpoint,
 )
 from training.bpe_dataset import (
+    bpe_dataset_tokenizer_fingerprint,
     load_bpe_dataset,
     make_bpe_dataloaders,
     split_bpe_segments,
@@ -39,6 +40,30 @@ ENGINE_CONFIG_KEYS = {
     "learning_rate", "weight_decay", "gradient_clipping", "evaluation_interval",
     "checkpoint_interval", "device",
 }
+
+
+def validate_bpe_dataset_tokenizer(
+    artifact: Mapping[str, Any], tokenizer: BPETokenizer
+) -> None:
+    """Reject artifacts whose fingerprint or stored IDs disagree with BPE.
+
+    Phase 12 artifacts predate the fingerprint field, so their full text is
+    re-encoded as a compatibility check instead of trusting vocabulary size.
+    """
+    if artifact["vocab_size"] != tokenizer.vocab_size:
+        raise ValueError("BPE dataset vocabulary size does not match tokenizer")
+    artifact_fingerprint = artifact.get("tokenizer_fingerprint")
+    current_fingerprint = bpe_dataset_tokenizer_fingerprint(tokenizer)
+    if artifact_fingerprint is not None and artifact_fingerprint != current_fingerprint:
+        raise ValueError("BPE dataset tokenizer fingerprint does not match loaded vocabulary")
+    for segment in artifact["segments"]:
+        if (
+            tokenizer.decode(segment["token_ids"]) != segment["text"]
+            or tokenizer.encode(segment["text"]) != segment["token_ids"]
+        ):
+            raise ValueError(
+                f"BPE dataset sentence {segment['sentence_index']} token IDs do not match tokenizer"
+            )
 
 
 def validate_bpe_engine_config(config: Mapping[str, Any]) -> dict[str, Any]:
@@ -186,13 +211,7 @@ def run_bpe_training(
     config = validate_bpe_engine_config(training_config)
     tokenizer = BPETokenizer.load(tokenizer_path)
     artifact = load_bpe_dataset(dataset_path)
-    if artifact["vocab_size"] != tokenizer.vocab_size:
-        raise ValueError("BPE dataset vocabulary size does not match tokenizer")
-    for segment in artifact["segments"]:
-        if tokenizer.decode(segment["token_ids"]) != segment["text"]:
-            raise ValueError(
-                f"BPE dataset sentence {segment['sentence_index']} does not match tokenizer"
-            )
+    validate_bpe_dataset_tokenizer(artifact, tokenizer)
 
     model_config = load_bpe_model_config(model_config_path, tokenizer)
     if model_config["block_size"] != config["block_size"]:

@@ -8,8 +8,10 @@ from pathlib import Path
 import torch
 from torch.utils.data import DataLoader
 
+from tokenizer.bpe_tokenizer import BPETokenizer
 from training.bpe_dataset import (
     BpeNextTokenDataset,
+    bpe_dataset_tokenizer_fingerprint,
     build_bpe_dataset_artifact,
     load_bpe_dataset,
     load_bpe_training_config,
@@ -46,6 +48,10 @@ class BpePreparationTests(unittest.TestCase):
             self.assertEqual(loaded["statistics"]["prose_sentences"], 13)
             self.assertEqual(loaded["statistics"]["encoded_token_count"], 719)
             self.assertEqual(loaded["statistics"]["source_characters_not_encoded_as_tokens"], 66)
+            self.assertEqual(
+                loaded["tokenizer_fingerprint"],
+                bpe_dataset_tokenizer_fingerprint(BPETokenizer.load(BPE_VOCAB)),
+            )
             with self.assertRaises(FileExistsError):
                 build_bpe_dataset_artifact(EDUCATIONAL_TEXT, BPE_VOCAB, output_path)
 

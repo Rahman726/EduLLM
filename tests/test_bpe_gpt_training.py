@@ -15,12 +15,17 @@ from model.bpe_gpt import (
     validate_bpe_model_config,
 )
 from tokenizer.bpe_tokenizer import BPETokenizer
-from training.bpe_checkpoint import load_bpe_checkpoint, save_bpe_checkpoint
+from training.bpe_checkpoint import (
+    bpe_tokenizer_fingerprint,
+    load_bpe_checkpoint,
+    save_bpe_checkpoint,
+)
 from training.bpe_dataset import BpeNextTokenDataset
 from training.bpe_trainer import (
     _append_history,
     bpe_training_step,
     evaluate_bpe_losses,
+    validate_bpe_dataset_tokenizer,
     validate_bpe_engine_config,
 )
 
@@ -105,6 +110,24 @@ class BpeTrainingEngineTests(unittest.TestCase):
         self.assertTrue(torch.isfinite(torch.tensor(norm)).item())
         self.assertTrue(any(not torch.equal(old, new) for old, new in zip(before, model.parameters())))
         self.assertTrue(all(p.grad is not None and torch.isfinite(p.grad).all().item() for p in model.parameters()))
+
+    def test_dataset_compatibility_checks_exact_fingerprint_and_token_ids(self) -> None:
+        artifact = {
+            "vocab_size": self.tokenizer.vocab_size,
+            "tokenizer_fingerprint": bpe_tokenizer_fingerprint(self.tokenizer),
+            "segments": [{"sentence_index": 0, "text": "A short sentence.",
+                          "token_ids": self.tokenizer.encode("A short sentence.")}],
+        }
+        validate_bpe_dataset_tokenizer(artifact, self.tokenizer)
+
+        mismatch = dict(artifact, tokenizer_fingerprint="0" * 64)
+        with self.assertRaisesRegex(ValueError, "fingerprint"):
+            validate_bpe_dataset_tokenizer(mismatch, self.tokenizer)
+
+        invalid_ids = dict(artifact, tokenizer_fingerprint=None)
+        invalid_ids["segments"] = [dict(artifact["segments"][0], token_ids=[ord("?")])]
+        with self.assertRaisesRegex(ValueError, "token IDs do not match"):
+            validate_bpe_dataset_tokenizer(invalid_ids, self.tokenizer)
 
     def test_validation_is_finite_and_does_not_update_parameters(self) -> None:
         model = BpeGPT(self.tokenizer, self.config)
