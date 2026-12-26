@@ -1,0 +1,13 @@
+Evidence, ecosystems, and experiments
+
+Science is a way to build explanations from observations and tests. An observation records something noticed or measured, such as the temperature of water over time. An explanation proposes why the pattern occurred. Keeping those ideas distinct matters: seeing a plant grow near a window is an observation, while saying that light caused the growth is a claim that can be tested against other possibilities.
+
+A fair experiment changes one factor while keeping relevant conditions as similar as possible. Suppose a learner wants to compare how two kinds of soil affect seedling growth. Seeds should be similar, receive the same amount of water, and be kept at similar temperatures. The soil type is the factor deliberately changed. Measuring several seedlings in each group helps reveal natural variation. A result from one seedling may be interesting, but it is weak evidence for a broad conclusion.
+
+Ecosystems contain living organisms and the nonliving conditions around them. Plants use light energy to build sugars from water and carbon dioxide, releasing oxygen as part of photosynthesis. Animals obtain energy by eating plants or other animals. Decomposers such as fungi and many bacteria break down dead material and return nutrients to the environment. Energy moves through these relationships, while matter is reused in cycles.
+
+In a food web, one organism may have several food sources and several consumers. A simple chain can help explain one pathway, but it leaves out the other connections. If a population changes, the effects may spread through the web. For example, a decline in a plant species can affect insects that feed on it and animals that feed on those insects. The size of the effect depends on the organisms and conditions involved.
+
+Water changes state when energy moves into or out of it. Heating can cause liquid water to evaporate; cooling water vapor can lead to condensation. These processes help move water through the environment. Clouds form from tiny droplets or ice crystals, but the presence of clouds alone does not determine exactly when or where rain will fall. Weather depends on interacting conditions such as temperature, air movement, and moisture.
+
+Scientific conclusions are strongest when methods and evidence are described clearly enough for other people to evaluate. Measurements should include units, and unusual results should be checked rather than removed merely because they are inconvenient. Scientific explanations can change when better evidence becomes available. Revising an explanation is a normal part of inquiry, not a failure of science.

@@ -1,0 +1,13 @@
+Measurement, models, and mathematical reasoning
+
+Mathematics provides ways to describe quantities and relationships. Measurement begins with a quantity, a unit, and a method. Saying that a table is 120 centimeters long is more informative than saying that it is long because the number and unit together make the claim testable. A measurement still has uncertainty: a ruler with millimeter marks cannot justify reporting a length to a hundredth of a millimeter.
+
+Fractions represent equal parts of a whole. If a recipe uses three quarters of a cup of water and another quarter cup is added, the total is one cup because the denominators describe fourths of the same unit. Fractions can also compare quantities. A map scale of one centimeter for every five kilometers means that a four-centimeter route represents twenty kilometers, provided the route is measured in a straight line on the map.
+
+Ratios compare two quantities by division. If a class has 12 students who cycle to school and 18 who use another method, the ratio of cyclists to the whole class is 12 to 30, or two to five after simplification. The order matters: two to five is not the same comparison as five to two. Ratios are useful for recipes, maps, speed, and mixtures, but the quantities and units must be interpreted correctly.
+
+An equation states that two expressions have the same value. Solving an equation means finding values that make the statement true. For example, if a notebook costs the same amount each and four notebooks cost 600 units of currency, the equation four times the price equals 600. Dividing both sides by four gives a price of 150. The same operation must be applied to both sides so that equality is preserved.
+
+Graphs make relationships visible. A line rising steadily can represent distance increasing at a constant speed over time. The slope describes how much the vertical quantity changes for a given change in the horizontal quantity. A graph can also hide information if its axes begin at unusual values or use uneven intervals, so a reader should check the labels and scale before comparing bars or slopes.
+
+Mathematical models simplify situations to answer a question. A model of travel time might divide distance by average speed, but it will not describe every stop or traffic delay. Models are useful when their assumptions are stated and their results are checked against observations. If a model repeatedly gives poor estimates, the assumptions or measurements may need revision rather than a more complicated calculation by default.

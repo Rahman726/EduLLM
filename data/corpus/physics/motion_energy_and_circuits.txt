@@ -1,0 +1,13 @@
+Motion, energy, and simple circuits
+
+Physics describes matter, motion, energy, and interactions. A description of motion needs a reference point. A passenger sitting on a moving bus is at rest relative to the seat but moving relative to a building beside the road. Position and time measurements let us describe this change. Average speed is distance traveled divided by elapsed time, while velocity also includes direction.
+
+Forces can change an object's motion. A push or pull has both size and direction. If the forces on a stationary box balance, the box does not begin accelerating simply because forces are present. If one horizontal force becomes larger, the unbalanced force can cause a change in motion. Friction between surfaces often opposes sliding, although the amount depends on the materials and conditions.
+
+Gravity attracts objects with mass. Near Earth's surface, gravity gives falling objects a downward acceleration when air resistance is small. A dropped sheet of paper falls more slowly than a compact object of the same mass in ordinary air because air resistance affects the paper more. In a vacuum, the difference caused by air resistance disappears, illustrating why conditions matter when comparing observations.
+
+Energy is a useful accounting idea. A raised object has gravitational potential energy because of its position, and a moving object has kinetic energy. As the object falls, some potential energy becomes kinetic energy. In real situations, some energy also spreads into the surroundings as heat and sound. Energy has not vanished; it has changed form and become less concentrated for a useful task.
+
+An electric circuit needs a complete conducting path for a steady current to flow. A battery can provide a potential difference that drives charges through components. A switch opens or closes the path. A lamp changes electrical energy into light and heat. Components connected in series share one path; components in parallel have separate branches. If one series component breaks, the single path is interrupted, while a separate parallel branch may continue to work.
+
+Models in physics are chosen for a purpose. Treating a cart as a point can simplify a calculation about its travel, but it cannot explain how the cart's wheels rotate. A useful model leaves out details that do not matter to the question while keeping the features that do. Comparing predictions with measurements helps decide whether the simplification is acceptable.

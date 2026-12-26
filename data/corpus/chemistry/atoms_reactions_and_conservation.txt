@@ -1,0 +1,13 @@
+Atoms, mixtures, and chemical change
+
+Chemistry examines the substances that make up materials and the changes those substances undergo. Matter is made of atoms. Each element is defined by the number of protons in its atoms. Atoms can join in different arrangements to form molecules or other structures. The arrangement and interactions of particles help explain why materials have different properties, such as melting at different temperatures or conducting electricity differently.
+
+A mixture contains substances together without requiring them to become a new substance. Sand stirred into water can often be separated by filtering because the solid particles do not pass through the filter in the same way as the liquid. Salt dissolved in water is harder to see, but the salt is still present. Evaporating the water can leave salt behind. A solution is a mixture in which one substance is distributed through another at a small scale.
+
+A chemical reaction rearranges atoms into new substances. When iron reacts with oxygen and water over time, rust forms and has properties unlike those of the original iron. During a reaction, atoms are conserved: they are rearranged, not created or destroyed. This idea explains why a balanced chemical equation has the same number of each kind of atom on both sides.
+
+Temperature describes how hot or cold a system is, while heat is energy transferred because of a temperature difference. When a warm object touches a cooler one, energy can move from the warmer object to the cooler surroundings. The objects may approach the same temperature. This transfer does not mean that coldness flows as a substance; it is a way of describing energy movement.
+
+Acids and bases can be compared using their behavior in water and measured with indicators or instruments. The pH scale is a useful way to describe acidity, but a single pH number does not describe every property of a solution. Concentration and the substances present also matter. A safe investigation uses appropriate equipment, follows instructions, and avoids tasting or directly touching unknown chemicals.
+
+Chemistry models have limits. Particle drawings can show that atoms are rearranged during a reaction, but they are not photographs of atoms. A model that uses colored spheres may help track composition while hiding electron behavior or the forces between particles. Using more than one representation can make an explanation clearer, provided the learner remembers what each model leaves out.

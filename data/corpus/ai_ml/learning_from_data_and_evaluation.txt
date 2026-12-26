@@ -1,0 +1,13 @@
+Artificial intelligence, machine learning, and evaluation
+
+Artificial intelligence is a broad field concerned with building systems that perform tasks associated with perception, prediction, planning, or language. Some systems follow explicit rules written by people. Machine learning is a family of methods in which a program adjusts internal parameters using examples or feedback. The two terms overlap, but they are not synonyms: not every AI system learns from data, and machine learning is one approach within AI.
+
+In supervised learning, examples contain an input and a target answer. A model trained to sort pictures of plants might receive labeled images and learn patterns that help predict a label for a new image. During training, it compares its prediction with the known target and adjusts parameters to reduce an error measure called a loss. A lower training loss means the model fits those examples better; it does not prove that its predictions are correct on new cases.
+
+Data should represent the situations where a model is expected to be used. If a system sees examples from only one camera or one season, it may perform poorly under different lighting or weather. Data can also contain errors, duplicated records, or unfair patterns inherited from earlier decisions. Checking the source, quality, and coverage of data is part of building a responsible system.
+
+Evaluation uses examples held apart from training. A validation set can help compare design choices, while a final test set should be reserved for an independent estimate after those choices are made. Closely related copies should not be split across these groups, because a model may appear to generalize after seeing nearly the same example during training. Metrics should match the task: accuracy may hide rare errors when one class is much more common than another.
+
+Language models predict tokens based on preceding tokens. A token can be a character, a byte, or a word-like piece. Repeated next-token prediction can produce a sequence that resembles the training patterns, but fluent wording is not a guarantee of factual accuracy. A model can produce a confident-sounding statement that is unsupported or wrong. Important claims should be checked against reliable evidence.
+
+Machine learning is most useful when people understand its limits and monitor its behavior. A model's output should be treated as a prediction or suggestion, not as an explanation of how the world must work. People remain responsible for deciding whether a model is appropriate for a task, what evidence to collect, and how to respond when errors affect others.

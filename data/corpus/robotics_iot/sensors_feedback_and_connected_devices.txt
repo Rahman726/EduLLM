@@ -1,0 +1,13 @@
+Robotics, sensors, feedback, and connected devices
+
+A robot combines physical parts, sensors, computation, and actuators to carry out tasks. A sensor measures something about the robot or its surroundings, such as distance, light, or wheel rotation. An actuator produces an action, such as turning a wheel or moving a gripper. A controller uses sensor readings and programmed rules to choose actuator commands. This cycle connects information processing with physical change.
+
+Feedback means using a result to adjust later action. A simple temperature controller compares a measured room temperature with a chosen target. If the room is cooler than the target, it may switch on a heater; when the room is warm enough, it may switch it off. The measurement can be noisy, so a controller that reacts to every tiny change may switch rapidly. A small tolerance range can make behavior steadier.
+
+Robots must interpret measurements in context. A distance sensor may report a nearby object, but it may not identify whether the object is a wall, a box, or a person. A wheel encoder can estimate how far a wheel turned, but a wheel that slips may travel a different distance than expected. Combining sensors can improve a system's estimate, although each added sensor also brings calibration and failure questions.
+
+The Internet of Things describes physical devices that exchange data over networks. A sensor in a greenhouse might send temperature and moisture readings to a local controller. A network connection can make remote monitoring possible, but it also creates dependence on power, connectivity, and secure communication. A device should collect only the data needed for its purpose and protect that data from unauthorized access.
+
+Automation does not remove the need for human planning. A small mobile robot can follow a marked route in a classroom, but changes in lighting, surface, or obstacles may disrupt it. Testing should include normal conditions and reasonable variations. Emergency stops, safe speed limits, and clear indicators help people understand what a robot is doing and intervene if necessary.
+
+Design is a cycle of making a model, building a prototype, measuring its behavior, and revising the design. If a robot misses a turn, the team can inspect sensor readings, timing, wheel motion, and the route itself. Changing one factor at a time can help identify causes. Keeping records of each test prevents a team from repeating unsuccessful changes without learning from them.
