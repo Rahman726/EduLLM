@@ -1,0 +1,234 @@
+{
+  "format": "EduLLMCorpusValidationReport",
+  "format_version": 1,
+  "valid": true,
+  "manifest_path": "data/corpus/manifest.json",
+  "tokenizer_path": "tokenizer/experiments/educational_bpe_vocab.json",
+  "tokenizer_vocab_size": 300,
+  "totals": {
+    "documents": 10,
+    "characters": 25821,
+    "words": 4089,
+    "unique_words": 1270,
+    "sentences": 275,
+    "bpe_tokens": 18518,
+    "duplicate_documents": 0,
+    "duplicate_sentences": 0
+  },
+  "topic_distribution": {
+    "Artificial Intelligence and Machine Learning": {
+      "documents": 1,
+      "characters": 2625,
+      "words": 419,
+      "sentences": 25,
+      "tokens": 1897
+    },
+    "Biology": {
+      "documents": 1,
+      "characters": 2590,
+      "words": 396,
+      "sentences": 27,
+      "tokens": 1860
+    },
+    "Chemistry": {
+      "documents": 1,
+      "characters": 2500,
+      "words": 397,
+      "sentences": 27,
+      "tokens": 1799
+    },
+    "Computer Science": {
+      "documents": 1,
+      "characters": 2899,
+      "words": 462,
+      "sentences": 30,
+      "tokens": 2097
+    },
+    "English Language": {
+      "documents": 1,
+      "characters": 2461,
+      "words": 378,
+      "sentences": 26,
+      "tokens": 1732
+    },
+    "Everyday General Knowledge": {
+      "documents": 1,
+      "characters": 2583,
+      "words": 414,
+      "sentences": 27,
+      "tokens": 1860
+    },
+    "General Science": {
+      "documents": 1,
+      "characters": 2642,
+      "words": 414,
+      "sentences": 30,
+      "tokens": 1882
+    },
+    "Mathematics": {
+      "documents": 1,
+      "characters": 2546,
+      "words": 421,
+      "sentences": 26,
+      "tokens": 1820
+    },
+    "Physics": {
+      "documents": 1,
+      "characters": 2479,
+      "words": 391,
+      "sentences": 30,
+      "tokens": 1768
+    },
+    "Robotics and IoT": {
+      "documents": 1,
+      "characters": 2496,
+      "words": 397,
+      "sentences": 27,
+      "tokens": 1803
+    }
+  },
+  "source_type_breakdown": {
+    "original_project_content": 10
+  },
+  "license_breakdown": {
+    "AI-generated output; OpenAI Terms of Use ownership language is subject to applicable law; not a public-domain or Creative Commons dedication.": 10
+  },
+  "checks": {
+    "utf8_and_text_well_formed": true,
+    "manifest_provenance_complete": true,
+    "checksums_match": true,
+    "no_duplicate_documents": true,
+    "no_duplicate_sentences": true,
+    "repetition_within_thresholds": true,
+    "bpe_exact_round_trip": true
+  },
+  "documents": [
+    {
+      "path": "computer_science/algorithms_data_and_testing.txt",
+      "title": "Algorithms, data, and testing",
+      "topic": "Computer Science",
+      "source_type": "original_project_content",
+      "license": "AI-generated output; OpenAI Terms of Use ownership language is subject to applicable law; not a public-domain or Creative Commons dedication.",
+      "sha256": "d1510504ceb7141a250512cf00c4ce44490d35b3b2807904a2d2faefb82d8a56",
+      "characters": 2899,
+      "words": 462,
+      "sentences": 30,
+      "bpe_tokens": 2097
+    },
+    {
+      "path": "mathematics/measurement_models_and_reasoning.txt",
+      "title": "Measurement, models, and mathematical reasoning",
+      "topic": "Mathematics",
+      "source_type": "original_project_content",
+      "license": "AI-generated output; OpenAI Terms of Use ownership language is subject to applicable law; not a public-domain or Creative Commons dedication.",
+      "sha256": "0741c8d1aa6b7b5177a7021cd85eddf9defab7ed5be0749ba3c303d96e53f6fa",
+      "characters": 2546,
+      "words": 421,
+      "sentences": 26,
+      "bpe_tokens": 1820
+    },
+    {
+      "path": "science/evidence_ecosystems_and_experiments.txt",
+      "title": "Evidence, ecosystems, and experiments",
+      "topic": "General Science",
+      "source_type": "original_project_content",
+      "license": "AI-generated output; OpenAI Terms of Use ownership language is subject to applicable law; not a public-domain or Creative Commons dedication.",
+      "sha256": "19806a22b3af70c2254f51052f3b16dabe18ec5109ee931a012de4cb8d811b9b",
+      "characters": 2642,
+      "words": 414,
+      "sentences": 30,
+      "bpe_tokens": 1882
+    },
+    {
+      "path": "physics/motion_energy_and_circuits.txt",
+      "title": "Motion, energy, and simple circuits",
+      "topic": "Physics",
+      "source_type": "original_project_content",
+      "license": "AI-generated output; OpenAI Terms of Use ownership language is subject to applicable law; not a public-domain or Creative Commons dedication.",
+      "sha256": "e80f34b3f4b4af2fd4b39ef7dda29b401fd30fdea580ce541f9f7ee08d567b5f",
+      "characters": 2479,
+      "words": 391,
+      "sentences": 30,
+      "bpe_tokens": 1768
+    },
+    {
+      "path": "biology/cells_traits_and_ecosystems.txt",
+      "title": "Cells, traits, and living systems",
+      "topic": "Biology",
+      "source_type": "original_project_content",
+      "license": "AI-generated output; OpenAI Terms of Use ownership language is subject to applicable law; not a public-domain or Creative Commons dedication.",
+      "sha256": "50f1e7ce82b8441c069e2237c05e21cd841176644b2f7c5d1437d9af265051cf",
+      "characters": 2590,
+      "words": 396,
+      "sentences": 27,
+      "bpe_tokens": 1860
+    },
+    {
+      "path": "chemistry/atoms_reactions_and_conservation.txt",
+      "title": "Atoms, mixtures, and chemical change",
+      "topic": "Chemistry",
+      "source_type": "original_project_content",
+      "license": "AI-generated output; OpenAI Terms of Use ownership language is subject to applicable law; not a public-domain or Creative Commons dedication.",
+      "sha256": "48c6a15f220932554e464b78b5d8983bdd4966c77a272949bbb448fc0d27a26a",
+      "characters": 2500,
+      "words": 397,
+      "sentences": 27,
+      "bpe_tokens": 1799
+    },
+    {
+      "path": "ai_ml/learning_from_data_and_evaluation.txt",
+      "title": "Artificial intelligence, machine learning, and evaluation",
+      "topic": "Artificial Intelligence and Machine Learning",
+      "source_type": "original_project_content",
+      "license": "AI-generated output; OpenAI Terms of Use ownership language is subject to applicable law; not a public-domain or Creative Commons dedication.",
+      "sha256": "144ccb3fa7e5b7267b61d4692a1767415d2492d8a8d7c54f4b3bd3f580ae3a34",
+      "characters": 2625,
+      "words": 419,
+      "sentences": 25,
+      "bpe_tokens": 1897
+    },
+    {
+      "path": "robotics_iot/sensors_feedback_and_connected_devices.txt",
+      "title": "Robotics, feedback, and connected devices",
+      "topic": "Robotics and IoT",
+      "source_type": "original_project_content",
+      "license": "AI-generated output; OpenAI Terms of Use ownership language is subject to applicable law; not a public-domain or Creative Commons dedication.",
+      "sha256": "e18a45bc587aedfb90486a65838d2ad52938d97f182c75b26a7cc3f166a7deba",
+      "characters": 2496,
+      "words": 397,
+      "sentences": 27,
+      "bpe_tokens": 1803
+    },
+    {
+      "path": "general_knowledge/maps_weather_and_daily_decisions.txt",
+      "title": "Maps, weather, and everyday information",
+      "topic": "Everyday General Knowledge",
+      "source_type": "original_project_content",
+      "license": "AI-generated output; OpenAI Terms of Use ownership language is subject to applicable law; not a public-domain or Creative Commons dedication.",
+      "sha256": "ee2ee5281cf77b839ea694d04417b924aa7b2d1300442af2ac8c5f3d11eac89c",
+      "characters": 2583,
+      "words": 414,
+      "sentences": 27,
+      "bpe_tokens": 1860
+    },
+    {
+      "path": "english/clear_explanations_reading_and_revision.txt",
+      "title": "Clear explanations, reading, and revision",
+      "topic": "English Language",
+      "source_type": "original_project_content",
+      "license": "AI-generated output; OpenAI Terms of Use ownership language is subject to applicable law; not a public-domain or Creative Commons dedication.",
+      "sha256": "83ddb7ab68531d20d4f705daf863d076390cc926aad304a2dcf6a5b9d13427cf",
+      "characters": 2461,
+      "words": 378,
+      "sentences": 26,
+      "bpe_tokens": 1732
+    }
+  ],
+  "repetition_flags": [],
+  "duplicate_document_pairs": [],
+  "duplicate_sentences": [],
+  "malformed_text_files": [],
+  "bpe_failures": [],
+  "warnings": [],
+  "errors": []
+}
