@@ -1,0 +1,216 @@
+{
+  "format": "EduLLMPhase16Evaluation",
+  "format_version": 1,
+  "evaluated_at_utc": "2026-12-29T16:01:42.670807+00:00",
+  "seed": 20261229,
+  "checkpoint": "C:\\Users\\Rehman_Awan\\OneDrive\\Desktop\\EduLLM\\checkpoints\\resume_20261229\\edullm_step_000110.pt",
+  "training_step": 110,
+  "architecture": {
+    "vocab_size": 75,
+    "embedding_dim": 32,
+    "block_size": 16,
+    "hidden_dim": 64,
+    "dropout": 0.1,
+    "model_type": "causal_attention",
+    "device": "cpu",
+    "num_heads": 4,
+    "attention_dropout": 0.1,
+    "use_causal_mask": true,
+    "attention_bias": true,
+    "num_transformer_blocks": 2,
+    "feed_forward_expansion_factor": 2,
+    "max_sequence_length": 16
+  },
+  "tokenizer": {
+    "path": "C:\\Users\\Rehman_Awan\\OneDrive\\Desktop\\EduLLM\\data\\vocab_training_ready.json",
+    "vocabulary_size": 75,
+    "dataset_token_count": 1306,
+    "dataset_id_min": 0,
+    "dataset_id_max": 74,
+    "all_dataset_ids_in_vocabulary": true,
+    "prompt_characters_compatible": true
+  },
+  "loss": {
+    "full_training_split_loss": 3.2004784330909635,
+    "full_validation_split_loss": 3.339500109354655,
+    "validation_minus_training_gap": 0.13902167626369133,
+    "checkpoint_recorded_training_loss": 3.0418611764907837,
+    "checkpoint_recorded_validation_loss": 3.317572593688965,
+    "evaluation_method": "target-token-weighted cross entropy over every batch from the checkpoint's seeded split"
+  },
+  "generation_settings": {
+    "max_new_tokens": 60,
+    "strategies": [
+      "greedy",
+      "temperature",
+      "top_k"
+    ],
+    "temperature": 0.8,
+    "top_k": 5,
+    "base_seed": 20261229
+  },
+  "generated_samples": [
+    {
+      "prompt": "What is an algorithm? ",
+      "strategy": "greedy",
+      "seed": 20261229,
+      "response": "ee e  e eeeeeeeeeeeee     e eeeeeeeeeeeee     e eeeeeeeeeeee",
+      "quality_proxies": {
+        "generated_characters": 60,
+        "generated_words": 8,
+        "repeated_word_token_rate": 0.5,
+        "repeated_character_4gram_rate": 0.7544,
+        "has_sentence_ending": false
+      }
+    },
+    {
+      "prompt": "What is an algorithm? ",
+      "strategy": "temperature",
+      "seed": 20261230,
+      "response": " c:anid9K,nDniOdCtrn st ThoBtee aQm(stnew ntrnrs 6Q3eeimaist",
+      "quality_proxies": {
+        "generated_characters": 60,
+        "generated_words": 6,
+        "repeated_word_token_rate": 0.0,
+        "repeated_character_4gram_rate": 0.0,
+        "has_sentence_ending": false
+      }
+    },
+    {
+      "prompt": "What is an algorithm? ",
+      "strategy": "top_k",
+      "seed": 20261231,
+      "response": "e e   ents nesenesetse nsre  sse   tenseesstre  ens  st itee",
+      "quality_proxies": {
+        "generated_characters": 60,
+        "generated_words": 10,
+        "repeated_word_token_rate": 0.1,
+        "repeated_character_4gram_rate": 0.0702,
+        "has_sentence_ending": false
+      }
+    },
+    {
+      "prompt": "Why do plants need sunlight? ",
+      "strategy": "greedy",
+      "seed": 20261232,
+      "response": "e e  e  eeeeeeeeeeeee e    e eeeeeeeeeeeee     e eeeeeeeeeee",
+      "quality_proxies": {
+        "generated_characters": 60,
+        "generated_words": 9,
+        "repeated_word_token_rate": 0.6667,
+        "repeated_character_4gram_rate": 0.7368,
+        "has_sentence_ending": false
+      }
+    },
+    {
+      "prompt": "Why do plants need sunlight? ",
+      "strategy": "temperature",
+      "seed": 20261233,
+      "response": "dcrsea e teeaMlatreFH:rSio eOD lh'OK tct h nni  i eeinsKestt",
+      "quality_proxies": {
+        "generated_characters": 60,
+        "generated_words": 10,
+        "repeated_word_token_rate": 0.0,
+        "repeated_character_4gram_rate": 0.0,
+        "has_sentence_ending": false
+      }
+    },
+    {
+      "prompt": "Why do plants need sunlight? ",
+      "strategy": "top_k",
+      "seed": 20261234,
+      "response": "esesten ensett et tt  nn  etssssestrsstte isi ts t st ettse ",
+      "quality_proxies": {
+        "generated_characters": 60,
+        "generated_words": 11,
+        "repeated_word_token_rate": 0.0,
+        "repeated_character_4gram_rate": 0.0351,
+        "has_sentence_ending": false
+      }
+    },
+    {
+      "prompt": "How does a circuit work? ",
+      "strategy": "greedy",
+      "seed": 20261235,
+      "response": "ee   e een eeeeeeeeee e  e  e eeeeeeeeeeeee     e eeeeeeeeee",
+      "quality_proxies": {
+        "generated_characters": 60,
+        "generated_words": 10,
+        "repeated_word_token_rate": 0.5,
+        "repeated_character_4gram_rate": 0.6842,
+        "has_sentence_ending": false
+      }
+    },
+    {
+      "prompt": "How does a circuit work? ",
+      "strategy": "temperature",
+      "seed": 20261236,
+      "response": "h.QsH y re.roabiec Hln ephtsedqjulnltslaIlo6iQsXoate6rfMaeXa",
+      "quality_proxies": {
+        "generated_characters": 60,
+        "generated_words": 5,
+        "repeated_word_token_rate": 0.0,
+        "repeated_character_4gram_rate": 0.0,
+        "has_sentence_ending": false
+      }
+    },
+    {
+      "prompt": "How does a circuit work? ",
+      "strategy": "top_k",
+      "seed": 20261237,
+      "response": "tteetetetn n nee nnee n e tesetttet  e en n et tseseteet  ee",
+      "quality_proxies": {
+        "generated_characters": 60,
+        "generated_words": 13,
+        "repeated_word_token_rate": 0.2308,
+        "repeated_character_4gram_rate": 0.1579,
+        "has_sentence_ending": false
+      }
+    },
+    {
+      "prompt": "What is a fraction? ",
+      "strategy": "greedy",
+      "seed": 20261238,
+      "response": "eeeeee e   eeeee eeeeeeeee  e ee  eeeeeeeeeeee ee    ee eeee",
+      "quality_proxies": {
+        "generated_characters": 60,
+        "generated_words": 10,
+        "repeated_word_token_rate": 0.3,
+        "repeated_character_4gram_rate": 0.7193,
+        "has_sentence_ending": false
+      }
+    },
+    {
+      "prompt": "What is a fraction? ",
+      "strategy": "temperature",
+      "seed": 20261239,
+      "response": "nlco XseeGm ciiln spnnsrofh ct enStey SCshmsDesnbeXneHeTltr,",
+      "quality_proxies": {
+        "generated_characters": 60,
+        "generated_words": 7,
+        "repeated_word_token_rate": 0.0,
+        "repeated_character_4gram_rate": 0.0,
+        "has_sentence_ending": false
+      }
+    },
+    {
+      "prompt": "What is a fraction? ",
+      "strategy": "top_k",
+      "seed": 20261240,
+      "response": "t  n ent  nsseetn t   tttieee sn nstnttt es ees     s e snee",
+      "quality_proxies": {
+        "generated_characters": 60,
+        "generated_words": 13,
+        "repeated_word_token_rate": 0.0769,
+        "repeated_character_4gram_rate": 0.0526,
+        "has_sentence_ending": false
+      }
+    }
+  ],
+  "elapsed_seconds": 40.285191400005715,
+  "runtime": {
+    "python": "3.11.9",
+    "torch": "2.5.1+cpu",
+    "device": "cpu"
+  }
+}

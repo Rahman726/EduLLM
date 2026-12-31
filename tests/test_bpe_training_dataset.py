@@ -38,6 +38,18 @@ class BpePreparationTests(unittest.TestCase):
         )
         self.assertTrue(all(segment["text"].endswith((".", "!", "?")) for segment in segments))
 
+    def test_sentence_split_accepts_expanded_corpus_topics(self) -> None:
+        segments = split_educational_sentences(
+            "Artificial Intelligence and Machine Learning\n"
+            "Models should be tested on held-out examples.\n"
+            "Robotics and IoT\n"
+            "A sensor measures a changing environment."
+        )
+        self.assertEqual(
+            [segment["topic"] for segment in segments],
+            ["Artificial Intelligence and Machine Learning", "Robotics and IoT"],
+        )
+
     def test_builds_valid_separate_artifact_and_refuses_overwrite(self) -> None:
         with tempfile.TemporaryDirectory() as temporary_directory:
             output_path = Path(temporary_directory) / "encoded_bpe.json"
@@ -98,7 +110,7 @@ class BpeNextTokenDatasetTests(unittest.TestCase):
     def test_empty_short_and_invalid_segments_are_rejected(self) -> None:
         with self.assertRaisesRegex(ValueError, "must not be empty"):
             BpeNextTokenDataset([], block_size=3)
-        with self.assertRaisesRegex(ValueError, "at least block_size \+ 1"):
+        with self.assertRaisesRegex(ValueError, r"at least block_size \+ 1"):
             BpeNextTokenDataset([[1, 2, 3]], block_size=3)
         with self.assertRaisesRegex(ValueError, "outside vocabulary"):
             BpeNextTokenDataset([[1, 2, 300, 4]], block_size=2, vocab_size=300)

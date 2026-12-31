@@ -17,7 +17,19 @@ from tokenizer.bpe_tokenizer import BPETokenizer
 
 DATASET_FORMAT = "EduLLMBpeTrainingDataset"
 DATASET_VERSION = 1
-TOPICS = ("Computer Science", "Mathematics", "General Science", "English")
+TOPICS = (
+    "Computer Science",
+    "Mathematics",
+    "General Science",
+    "English",
+    "Physics",
+    "Biology",
+    "Chemistry",
+    "Artificial Intelligence and Machine Learning",
+    "Robotics and IoT",
+    "Everyday General Knowledge",
+    "English Language",
+)
 
 
 def validate_bpe_training_config(config: Mapping[str, Any]) -> dict[str, Any]:

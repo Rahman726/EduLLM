@@ -1,0 +1,63 @@
+{
+  "runs": [
+    {
+      "started_at_utc": "2026-12-29T15:54:22.844528+00:00",
+      "training_config": {
+        "block_size": 16,
+        "batch_size": 8,
+        "train_split": 0.9,
+        "validation_split": 0.1,
+        "learning_rate": 0.0003,
+        "max_training_steps": 110,
+        "evaluation_interval": 10,
+        "evaluation_batches": 2,
+        "weight_decay": 0.01,
+        "gradient_clipping": 1.0,
+        "random_seed": 42,
+        "checkpoint_interval": 50,
+        "device": "cpu"
+      },
+      "model_config": {
+        "vocab_size": 75,
+        "embedding_dim": 32,
+        "block_size": 16,
+        "hidden_dim": 64,
+        "dropout": 0.1,
+        "model_type": "causal_attention",
+        "device": "cpu",
+        "num_heads": 4,
+        "attention_dropout": 0.1,
+        "use_causal_mask": true,
+        "attention_bias": true,
+        "num_transformer_blocks": 2,
+        "feed_forward_expansion_factor": 2,
+        "max_sequence_length": 16
+      },
+      "result": {
+        "initial_training_loss": 4.6022162437438965,
+        "final_training_loss": 3.0418611764907837,
+        "validation_loss": 3.317572593688965,
+        "last_step_loss": 3.310455083847046,
+        "training_step": 110,
+        "parameters_updated": true,
+        "trainable_parameters": 22539,
+        "elapsed_seconds": 0.30239240000082646,
+        "checkpoints": [
+          "checkpoints\\resume_20261229\\edullm_step_000110.pt"
+        ]
+      },
+      "metrics": [
+        {
+          "step": 110,
+          "training_loss": 3.0418611764907837,
+          "validation_loss": 3.317572593688965,
+          "step_loss": 3.310455083847046,
+          "gradient_norm": 1.4740490913391113,
+          "learning_rate": 0.0003,
+          "elapsed_seconds": 0.2753339000046253
+        }
+      ],
+      "resumed_from": "checkpoints\\expanded_vocabulary\\edullm_step_000100.pt"
+    }
+  ]
+}
